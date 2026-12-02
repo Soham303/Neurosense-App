@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">NeuroSense</string>
+    <string name="medical_disclaimer">This assessment is for informational and preliminary screening purposes only and is not a substitute for professional medical advice or diagnosis.</string>
+    <string name="hero_title">Early Parkinson\'s Disease Detection System</string>
+    <string name="hero_subtitle">Non-invasive multi-modal neurological screening across clinical quiz, spiral tremor, voice biomarkers, and brain MRI.</string>
+    <string name="sign_in">Sign In</string>
+    <string name="create_account">Create Account</string>
+    <string name="take_quiz">Take Screening Quiz</string>
+    <string name="start_spiral">Start Spiral Test</string>
+    <string name="voice_analysis">Voice Analysis</string>
+    <string name="brain_mri_scan">Brain MRI Scan</string>
+    <string name="nearby_specialists">Nearby Neurologists &amp; Specialists</string>
+</resources>

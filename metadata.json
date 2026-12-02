@@ -1,0 +1,6 @@
+{
+  "name": "NeuroSense",
+  "description": "AI-powered Early Parkinson's Disease Detection & Neurological Screening Platform across Clinical Quiz, Spiral Tremor, Voice Biomarkers, and Brain MRI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
